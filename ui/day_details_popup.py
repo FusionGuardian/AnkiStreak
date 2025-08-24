@@ -45,7 +45,7 @@ class DayDetailsPopup(QDialog):
             QLabel#HeaderLabel {
                 font-weight: bold;
                 font-size: 16px;
-                background-color: #3C3C3C;
+                background-color: #FF8C00;
                 padding: 0px;
                 margin: 0px;
             }
@@ -61,7 +61,7 @@ class DayDetailsPopup(QDialog):
                 border: none;
                 font-weight: bold;
                 font-size: 14px;
-                color: white;
+                color: white !important;
             }
             QPushButton#CloseButton:hover {
                 color: #dddddd;
